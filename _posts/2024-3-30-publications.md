@@ -4,7 +4,7 @@ title: Publications
 ---
 
 ### Journal Publications
-1. **Seungcheol Oh**, Chaemoon Im, Soohyun Park, Joongheon Kim. "Geometric and Lie-Algebraic Analysis of Expressivity and Trainability in Data-Reuploading Parametrized Quantum Circuits", accepted to *Physical Review A*, 2026.
+1. **Seungcheol Oh**, Chaemoon Im, Soohyun Park, Joongheon Kim. "Geometric and Lie-Algebraic Analysis of Expressivity and Trainability in Data-Reuploading Parametrized Quantum Circuits", accepted to *Physical Review A*, 2027.
 2. **Seungcheol Oh**, Chaemoon Im, Soohyun Park, Joongheon Kim. "Multichannel feature extraction for data-reuploading quantum neural networks", accepted to *Physical Review Applied*, 2026 [[paper](https://journals.aps.org/prapplied/abstract/10.1103/kprd-ld5d)].
 3. **Seungcheol Oh**, Emily Jimin Roh, Athanasios V. Vasilakos, Soohyun Park, Joongheon Kim. "Fourier Analysis Perspective on Quantum Neural Networks", accepted to *Communications Physics (Nature)*, 2026 [[paper](https://www.nature.com/articles/s42005-026-02680-x)].
 4. **Seungcheol Oh**, Chaemoon Im, Soohyun Park, Joongheon Kim. "Understanding Qubit Trajectories in Parameterized Quantum Circuits", accepted to *Physical Review A*, 2026 [[paper](https://journals.aps.org/pra/accepted/10.1103/1x3t-9kzq)].
